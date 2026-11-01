@@ -45,7 +45,7 @@ section{padding:6rem 5%}
 .section-title{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:1rem}
 .section-desc{font-family:var(--fm);color:var(--muted);max-width:540px;font-size:.88rem;line-height:1.9}
 
-/* QUÉ HAGO */
+/* QUÉ HACEMOS */
 #que-hago{background:var(--bg2);border-top:1px solid var(--border)}
 .que-hago-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:3.5rem}
 .que-hago-items{display:flex;flex-direction:column;gap:1.5rem}
@@ -88,8 +88,8 @@ section{padding:6rem 5%}
 .ej-link{display:inline-block;margin-top:1rem;font-family:var(--fm);font-size:.75rem;color:var(--accent);text-decoration:none}
 .ej-link:hover{color:var(--bright)}
 
-/* SOBRE MÍ */
-#sobre-mi{border-top:1px solid var(--border)}
+/* SOBRE NOSOTROS */
+#sobre-nosotros{border-top:1px solid var(--border)}
 .sobre-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:5rem;align-items:center;margin-top:3.5rem}
 .sobre-logo{display:flex;justify-content:center}
 .sobre-logo img{width:280px;height:280px;border-radius:50%;object-fit:cover;filter:drop-shadow(0 0 50px rgba(45,139,255,.3));transition:filter .3s}
